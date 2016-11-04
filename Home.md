@@ -1,1 +1,1 @@
-Welcome to the motion wikki!
+Welcome to the motion wiki!
